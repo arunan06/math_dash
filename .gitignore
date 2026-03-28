@@ -1,0 +1,62 @@
+# Built artifacts
+bin/
+gen/
+out/
+build/
+app/build/
+.gradle/
+/local.properties
+/.idea/workspace.xml
+/.idea/libraries
+/.idea/modules.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+/.idea/caches
+/.idea/shelf
+/.idea/gradle.xml
+/.idea/deploymentTargetSelector.xml
+/.idea/vcs.xml
+
+# Log files
+*.log
+
+# Android Studio
+*.iml
+.idea/modules.xml
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/datasources.xml
+.idea/dataSources.ids
+
+# Signing files
+*.jks
+*.keystore
+*.p12
+
+# External native build folder
+.externalNativeBuild
+.cxx
+
+# Captures
+/captures/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Caches
+.kotlin/
+
+# Gradle
+.gradle/
+
+# Secrets
+local.properties
+secrets.properties
+
+# Build Outputs
+*.apk
+*.ap_
+*.aab
+*.dex
+*.class
