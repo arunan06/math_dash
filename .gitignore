@@ -5,7 +5,6 @@ out/
 build/
 app/build/
 .gradle/
-/local.properties
 /.idea/workspace.xml
 /.idea/libraries
 /.idea/modules.xml
@@ -51,7 +50,6 @@ Thumbs.db
 .gradle/
 
 # Secrets
-local.properties
 secrets.properties
 
 # Build Outputs
